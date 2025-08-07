@@ -1,0 +1,227 @@
+@viewport {
+  width: device-width ;
+  zoom: 1.0 ;
+}
+
+*{
+  font-family: "Karla", sans-serif;
+}
+.navbar {
+  width: 100%;
+  height: 50px;
+  background-color: black;
+  position: sticky;
+  top: 0;
+}
+
+.navbar-container {
+  display: flex;
+  align-items: center;
+  padding: 0 50px;
+  height: 100%;
+  color: white;
+  font-family: "Sen", sans-serif;
+}
+
+.menu-container {
+  flex: 6;
+}
+
+.nav {
+  overflow: hidden;
+  padding:  50px;
+}
+
+.nav a {
+  float: left;
+  color: #f2f2f2;
+  text-align: center;
+  padding: 12px;
+  text-decoration: none;
+  font-size: 25px;
+  line-height: 25px;
+  border-radius: 4px;
+}
+
+.nav a:hover {
+  color: #696969;
+}
+
+.nav .active {
+  color: #7b42f3;
+}
+
+.nav-right {
+  float: right;
+}
+
+@media screen and (max-width: 500px) {
+  .nav a {
+    float: none;
+    display: block;
+    text-align: left;
+  }
+
+}
+
+body {
+  color: #ffffff;
+  margin: 0;
+  background-image: url('bluegradientbg.png');
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: cover;
+  }
+  
+.centered {
+  position: absolute;
+  top: 40%;
+  left: 40%;
+  transform: translate(-50%, -20%);
+  font-size: 50px;
+  color: #7b42f3;
+}
+
+.hero-section {
+   position: relative;
+   width: 100%;
+   height: 500px;
+   overflow: hidden;
+      }
+
+ .hero-content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 0 20px;
+  }
+.hero-title {
+  font-size: 70px;
+  font-weight: bold;
+  background: linear-gradient(to bottom, #7b42f3, #956dff);  
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+  margin-bottom: 0;
+      }
+.hero-description {
+  font-size: 25px;
+  margin-bottom: 30px;
+  color: #ffffff;
+      }
+.hero-buttons a {
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  font-weight: bold;
+  transition: transform 0.3s ease;
+  margin: 0 20px;
+      }
+.btn-roblox {
+  background: linear-gradient(to bottom, #7b42f3, #956dff);  
+  color: white;
+   }
+.btn-discord {
+  background: linear-gradient(to bottom, #7b42f3, #956dff);  
+  color: white;
+   }
+.btn-youtube {
+  background: white;
+  color: #7b42f3;
+  border: 2px solid #956dff;
+   }
+
+.button {
+  height: 100px;
+  width: 200px;
+  background: #7b42f3;
+  border: none;
+  color: white;
+  font-size: 30px;
+  border-radius: 50px;
+  cursor: pointer;
+}
+
+.button:hover {
+  background: #956dff;
+}
+
+.about {
+  position: absolute;
+  top: 50%;
+  left: 40%;
+  transform: translate(-50%, -50%);
+  font-size: 30px;
+  color: #ffffff;
+}
+
+table {
+  background: #ffffff;
+  color: #000000;
+  border-radius: 20px;
+  padding: 10px;
+  width: 75%;
+  position: absolute;
+  top: 20%;
+  left: 15%; 
+}
+
+td, th {
+  text-align: left;
+  padding: 10px;
+  background-color: #b6b6b6;
+} 
+
+body { margin: 0; padding: 0; }
+ul { list-style: none; }
+a { text-decoration: none; }
+.container {
+    width: 100%;
+    height: 100vh;
+
+    justify-content: center;
+    align-items: center;
+}
+
+.box { 
+    width: 350px; 
+    height: 610px; 
+    background: #1E1E26; 
+    border-radius: 10px; 
+    box-shadow: 2px 10px 12px rgba(0, 0, 0, .5);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    box-sizing: border-box;
+    margin: 20px 10px; 
+}
+
+    .box:hover { background-color: #17171D; transform-style: preserve-3d; transform: scale(1.02); transition: all ease .3s; }
+        .box:hover .marvel { color: #C0292B; transition: all ease .5s; }
+.model { height: 350px; max-height: 100%; max-width: 100%; }
+
+.details { display: flex; flex-direction: column; align-items: center; width: 300px; }
+    .details p { font-family: calibri; font-weight: bold; color: #6A6A74; text-align: center; margin-top: 20px; }
+.marvel { color: #32323E; font-weight: bold; letter-spacing: 2px; font-family: Bebas Kai; font-size: 25px; }
+.logo { height: 60px; }
+
+@media(max-width: 720px) {
+    .box { width: 94%; height: 500px; }
+    .model { height: 250px; }
+    .details p { font-size: 14px; width: 250px; } 
+}
+
+@media(max-height: 600px) {
+    .container { height: 90%; }
+}
+@charset "utf-8";
+/* CSS Document */
+
